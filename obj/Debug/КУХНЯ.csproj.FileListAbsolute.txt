@@ -1,0 +1,11 @@
+D:\Users\1213-3\Documents\2-ИСП\КУХНЯ\bin\Debug\КУХНЯ.exe.config
+D:\Users\1213-3\Documents\2-ИСП\КУХНЯ\bin\Debug\КУХНЯ.exe
+D:\Users\1213-3\Documents\2-ИСП\КУХНЯ\bin\Debug\КУХНЯ.pdb
+D:\Users\1213-3\Documents\2-ИСП\КУХНЯ\obj\Debug\КУХНЯ.csproj.AssemblyReference.cache
+D:\Users\1213-3\Documents\2-ИСП\КУХНЯ\obj\Debug\КУХНЯ.Form1.resources
+D:\Users\1213-3\Documents\2-ИСП\КУХНЯ\obj\Debug\КУХНЯ.Properties.Resources.resources
+D:\Users\1213-3\Documents\2-ИСП\КУХНЯ\obj\Debug\КУХНЯ.csproj.GenerateResource.cache
+D:\Users\1213-3\Documents\2-ИСП\КУХНЯ\obj\Debug\КУХНЯ.csproj.CoreCompileInputs.cache
+D:\Users\1213-3\Documents\2-ИСП\КУХНЯ\obj\Debug\КУХНЯ.exe
+D:\Users\1213-3\Documents\2-ИСП\КУХНЯ\obj\Debug\КУХНЯ.pdb
+D:\Users\1213-3\Documents\2-ИСП\КУХНЯ\obj\Debug\КУХНЯ.exe.config
